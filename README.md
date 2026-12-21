@@ -19,22 +19,23 @@ The dataset is used to analyze:
 
 Consumer-Shopping-Analytics/
 │
+├── Report/
+│   └── Consumer_Shopping_Analytics_Report.pdf
+│
 ├── Python/
 │   └── Consumer_Shopping_Analytics.ipynb
 │
 ├── SQL/
 │   └── Consumer_Shopping_Analytics_Sql.sql
 │
-├── CSV/
-│   └── Consumer_Shopping_Analytics_Data.csv
-│
 ├── Power BI/
 │   └── Consumer_Shopping_Analytics_Dashboard.pbix
 │
-├── Report/
-│   └── Consumer_Shopping_Analytics_Report.pdf
+├── CSV/
+│   └── Consumer_Shopping_Analytics_Data.csv
 │
 └── README.md
+
 ## 4. Tools and Technologies
 
 - **Python:** Data loading, cleaning, preprocessing, and exploratory data analysis.
